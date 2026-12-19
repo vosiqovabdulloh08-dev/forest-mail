@@ -6,7 +6,11 @@ A small 3D browser game: you drive a mail truck through a forest, collect 6 lost
 
 ![Menu](docs/menu.jpg)
 
-## Download and play
+## Play
+
+**[Play in the browser](https://vosiqovabdulloh08-dev.github.io/forest-mail/)**, no download needed.
+
+Or keep a copy on your computer:
 
 1. Open [Releases](../../releases/latest) and download `ForestMail.html`.
 2. Open the file in a desktop browser such as Chrome.
