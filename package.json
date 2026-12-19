@@ -1,0 +1,10 @@
+{
+  "name": "forest-mail",
+  "version": "1.0.0",
+  "description": "A small 3D browser game: collect parcels in the forest and bring them to the ranger",
+  "author": "Abdulloh",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": { "esbuild": "0.28.2", "three": "0.187.0" }
+}

@@ -1,0 +1,11 @@
+import truck from '../models/truck.glb';
+import tree_a from '../models/tree_a.glb';
+import tree_b from '../models/tree_b.glb';
+import bush from '../models/bush.glb';
+import grass from '../models/grass.glb';
+import rock from '../models/rock.glb';
+import beast from '../models/beast.glb';
+import ranger from '../models/ranger.glb';
+import parcel from '../models/parcel.glb';
+import camp from '../models/camp.glb';
+export default { truck, tree_a, tree_b, bush, grass, rock, beast, ranger, parcel, camp };

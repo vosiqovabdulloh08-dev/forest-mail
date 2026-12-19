@@ -1,0 +1,23 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forest Mail (Лесная почта)</title><style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#e9b98a;font:600 16px/1.4 "Trebuchet MS","Segoe UI",sans-serif;color:#fff6df}
+canvas{position:fixed;inset:0;display:block;touch-action:none}
+.p{background:#2c2430d9;border-radius:12px;padding:9px 15px}
+#hud{position:fixed;left:16px;top:16px;pointer-events:none}#hud b{font-size:21px}#hearts{margin-left:12px;font-size:21px;color:#ff7d61;letter-spacing:2px}#hint{color:#ffd27a;font-size:15px}
+button:focus-visible{outline:3px solid #fff!important;outline-offset:2px}
+#keys{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);font-size:14px;white-space:pre;pointer-events:none}
+#mark{position:fixed;left:0;top:0;text-align:center;font-size:14px;text-shadow:0 1px 4px #000;pointer-events:none}#mark i{display:block;width:16px;height:16px;margin:0 auto 2px;background:#ffd27a;border:3px solid #2c2430;transform:rotate(45deg);border-radius:3px}
+#toast{position:fixed;left:50%;top:21%;transform:translateX(-50%);font-size:26px;text-align:center;text-shadow:0 2px 8px #2c2430;opacity:0;transition:opacity .25s;pointer-events:none}
+#flash{position:fixed;inset:0;background:#d8331f;opacity:0;pointer-events:none}
+#menu{position:fixed;inset:0;display:grid;place-items:center;background:linear-gradient(90deg,#2c2430d0,#2c243040 70%);padding:24px}
+#menu>div{justify-self:start;margin-left:6vw;max-width:500px}#menu h1{font-size:58px;line-height:1;margin:0 0 14px;color:#ffd27a}#menu p{margin:0 0 14px;font-weight:400;font-size:18px}
+#go{font:inherit;font-size:20px;border:0;border-radius:10px;background:#e0562f;color:#fff;padding:13px 30px;cursor:pointer}#go:hover{background:#ef6a41}
+@media(max-height:640px){#menu h1{font-size:40px}#menu p{font-size:15px;margin-bottom:9px}}
+@media(max-width:900px){#keys{white-space:pre-wrap;width:94vw;text-align:center;font-size:12px}}
+</style></head><body>
+<div id="flash"></div>
+<div id="mark"><i></i><span></span></div>
+<div id="hud" class="p"><b id="cnt">Посылки 0 / 6</b><span id="hearts">♥♥♥</span><div id="hint"></div></div>
+<div id="toast" role="status"></div><div id="keys" class="p"></div>
+<div id="menu"><div><h1 id="mt">Лесная почта</h1><p id="mp"></p><button id="go">Поехали</button></div></div>
+<script>/*BUNDLE*/</script></body></html>
